@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "Ymt2RwbRCcU2IIZ5BrYUykmGBbxXpEkunc6MVT1wwoCJg44QrQ2USu8713blNAcx03YldwtUAsE+ebTvF5eCnw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\John Reich\\Desktop\\wyterraform-src\\Wyterraform\\src\\wytrfm\\wytrfm.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\John Reich\\.nuget\\packages\\microsoft.netcore.app.ref\\5.0.0\\microsoft.netcore.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\John Reich\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\5.0.0\\microsoft.windowsdesktop.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\John Reich\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\5.0.0\\microsoft.aspnetcore.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\John Reich\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\5.0.17\\microsoft.netcore.app.host.win-x64.5.0.17.nupkg.sha512"
+  ],
+  "logs": []
+}

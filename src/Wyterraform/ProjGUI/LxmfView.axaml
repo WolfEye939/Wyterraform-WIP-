@@ -1,0 +1,62 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:LxmfPOC.ViewModels"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="LxmfPOC.Views.LxmfView">
+    <Design.DataContext>
+        <vm:LxmfViewModel/>
+    </Design.DataContext>
+
+    <DockPanel>
+        <!--DockPanel DockPanel.Dock="Bottom">
+            <ContentControl Classes="footer left"
+                        DockPanel.Dock="Left"-->
+        <ContentControl Classes="footer"
+                        DockPanel.Dock="Bottom">
+            <StackPanel Orientation="Horizontal"
+                    HorizontalAlignment="Left">
+                <Button Content="Unpack"
+                        Command="{Binding UnpackFile}"/>
+            </StackPanel>
+        </ContentControl>
+            <!--ContentControl Classes="footer right">
+                
+            </ContentControl>
+        </DockPanel-->
+        <ContentControl Classes="body">
+            <Grid RowDefinitions="Auto,Auto,Auto,Auto"
+                ColumnDefinitions="*,Auto">
+                <TextBlock Text="LXMF file to unpack"
+                        Grid.Column="0"
+                        Grid.Row="0"
+                        Grid.ColumnSpan="99"/>
+                
+                <TextBox Text="{Binding InPath}"
+                        Grid.Column="0"
+                        Grid.Row="1"/>
+                <Button Content="Browse..."
+                        Grid.Column="1"
+                        Grid.Row="1"
+                        Command="{Binding BrowseForInPath, Mode=OneWay}"
+                        CommandParameter="{Binding $parent[Window], Mode=OneWay}"/>
+                
+
+                <TextBlock Text="Contents folder"
+                        Grid.Column="0"
+                        Grid.Row="2"
+                        Grid.ColumnSpan="99"/>
+                
+                <TextBox Text="{Binding ContentPath}"
+                        Grid.Column="0"
+                        Grid.Row="3"/>
+                <Button Content="Browse..."
+                        Grid.Column="1"
+                        Grid.Row="3"
+                        Command="{Binding BrowseForContentPath, Mode=OneWay}"
+                        CommandParameter="{Binding $parent[Window], Mode=OneWay}"/>
+            </Grid>
+        </ContentControl>
+    </DockPanel>
+</UserControl>

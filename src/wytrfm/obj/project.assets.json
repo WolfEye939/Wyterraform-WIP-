@@ -1,0 +1,136 @@
+{
+  "version": 3,
+  "targets": {
+    "net5.0": {
+      "CosmoLib/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v5.0",
+        "compile": {
+          "bin/placeholder/CosmoLib.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/CosmoLib.dll": {}
+        }
+      },
+      "Wyterraform.Scriptable/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v5.0",
+        "dependencies": {
+          "CosmoLib": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Wyterraform.Scriptable.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Wyterraform.Scriptable.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CosmoLib/1.0.0": {
+      "type": "project",
+      "path": "../CosmoLib/CosmoLib.csproj",
+      "msbuildProject": "../CosmoLib/CosmoLib.csproj"
+    },
+    "Wyterraform.Scriptable/1.0.0": {
+      "type": "project",
+      "path": "../Wyterraform.Scriptable/Wyterraform.Scriptable.csproj",
+      "msbuildProject": "../Wyterraform.Scriptable/Wyterraform.Scriptable.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net5.0": [
+      "CosmoLib >= 1.0.0",
+      "Wyterraform.Scriptable >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\John Reich\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\John Reich\\Desktop\\wyterraform-src\\Wyterraform\\src\\wytrfm\\wytrfm.csproj",
+      "projectName": "wytrfm",
+      "projectPath": "C:\\Users\\John Reich\\Desktop\\wyterraform-src\\Wyterraform\\src\\wytrfm\\wytrfm.csproj",
+      "packagesPath": "C:\\Users\\John Reich\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\John Reich\\Desktop\\wyterraform-src\\Wyterraform\\src\\wytrfm\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\John Reich\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net5.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net5.0": {
+          "targetAlias": "net5.0",
+          "projectReferences": {
+            "C:\\Users\\John Reich\\Desktop\\wyterraform-src\\Wyterraform\\src\\CosmoLib\\CosmoLib.csproj": {
+              "projectPath": "C:\\Users\\John Reich\\Desktop\\wyterraform-src\\Wyterraform\\src\\CosmoLib\\CosmoLib.csproj"
+            },
+            "c:\\Users\\John Reich\\Desktop\\wyterraform-src\\Wyterraform\\src\\Wyterraform.Scriptable\\Wyterraform.Scriptable.csproj": {
+              "projectPath": "c:\\Users\\John Reich\\Desktop\\wyterraform-src\\Wyterraform\\src\\Wyterraform.Scriptable\\Wyterraform.Scriptable.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      }
+    },
+    "frameworks": {
+      "net5.0": {
+        "targetAlias": "net5.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[5.0.0, 5.0.0]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.win-x64",
+            "version": "[5.0.17, 5.0.17]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[5.0.0, 5.0.0]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Ref",
+            "version": "[5.0.0, 5.0.0]"
+          }
+        ],
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.400\\RuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

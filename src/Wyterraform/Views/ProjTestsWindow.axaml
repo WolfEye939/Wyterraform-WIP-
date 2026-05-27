@@ -1,0 +1,91 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:Wyterraform.ViewModels"
+        xmlns:v="using:Wyterraform.Views"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:st="using:LxmfPOC.Styles"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Wyterraform.Views.ProjTestsWindow"
+        Icon="/Assets/avalonia-logo.ico"
+        Title="Wyterraform"
+        RequestedThemeVariant="Light">
+    <Design.DataContext>
+        <vm:MainWindowViewModel/>
+    </Design.DataContext>
+    <DockPanel>
+        <ContentControl Classes="footer"
+                        DockPanel.Dock="Bottom" />
+        <!--
+        <Panel Height="46"
+            DockPanel.Dock="Bottom"
+            Margin="-1,0,-1,-1">
+            <Panel.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="0,8">
+                    <GradientStop Offset="0" Color="#00000000" />
+                    <GradientStop Offset="1" Color="#40000000" />
+                </LinearGradientBrush>
+            </Panel.Background>
+            <st:AnglePoly Stroke="#80000000"
+                        StrokeThickness="2"
+                        HorizontalAlignment="Stretch"
+                        VerticalAlignment="Top"
+                        Height="36"
+                        TopLeftAngles="18/"
+                        TopRightAngles="18\"
+                        BottomRightAngles="18/"
+                        BottomLeftAngles="18\"
+                        Margin="100,0,164,0">
+                <st:AnglePoly.Fill>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="0,20">
+                        <GradientStop Offset="0" Color="#C0606060" />
+                        <GradientStop Offset="1" Color="#C0404040" />
+                        <GradientStop Offset="1" Color="#A0202020" />
+                    </LinearGradientBrush>
+                </st:AnglePoly.Fill>
+            </st:AnglePoly>
+
+
+            <st:AnglePoly Stroke="#80000000"
+                        StrokeThickness="2"
+                        HorizontalAlignment="Stretch"
+                        VerticalAlignment="Stretch"
+                        TopLeftAngles="96_24\"
+                        TopRightAngles="24/160_"
+                        Margin="0,12,0,0">
+                <st:AnglePoly.Fill>
+                    <LinearGradientBrush StartPoint="0%,0%" EndPoint="0%,100%">
+                        <GradientStop Offset="0.875" Color="#C0FFFFFF" />
+                        <GradientStop Offset="0.875" Color="#80FFFFFF" />
+                    </LinearGradientBrush>
+                </st:AnglePoly.Fill>
+            </st:AnglePoly>
+            <!- -
+            <st:AnglePoly Fill="#8000FF00"
+                        Stroke="#800000FF"
+                        StrokeThickness="1"
+                        HorizontalAlignment="Stretch"
+                        VerticalAlignment="Stretch"
+                        TopLeftAngles="96_28\"
+                        TopRightAngles="28/160_"
+            />
+            <st:AnglePoly Fill="#8000FF00"
+                        Stroke="#800000FF"
+                        StrokeThickness="1"
+                        HorizontalAlignment="Stretch"
+                        VerticalAlignment="Top"
+                        Height="36"
+                        TopLeftAngles="18/"
+                        TopRightAngles="18\"
+                        BottomRightAngles="18/"
+                        BottomLeftAngles="18\"
+            />
+            - ->
+        </Panel>
+        -->
+        <UniformGrid>
+            <Button x:Name="POC_ShowDoneWindow">Show POC DoneWindow</Button>
+            <Button x:Name="GUI_ShowLxmfView">Show GUI LxmfView</Button>
+        </UniformGrid>
+    </DockPanel>
+</Window>

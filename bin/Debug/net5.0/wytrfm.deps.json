@@ -1,0 +1,50 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v5.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v5.0": {
+      "wytrfm/1.0.0": {
+        "dependencies": {
+          "CosmoLib": "1.0.0",
+          "Wyterraform.Scriptable": "1.0.0"
+        },
+        "runtime": {
+          "wytrfm.dll": {}
+        }
+      },
+      "CosmoLib/1.0.0": {
+        "runtime": {
+          "CosmoLib.dll": {}
+        }
+      },
+      "Wyterraform.Scriptable/1.0.0": {
+        "dependencies": {
+          "CosmoLib": "1.0.0"
+        },
+        "runtime": {
+          "Wyterraform.Scriptable.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "wytrfm/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CosmoLib/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Wyterraform.Scriptable/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

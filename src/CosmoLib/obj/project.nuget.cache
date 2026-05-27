@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "htHAU4hHFla0j+7S048gD6BdmEAqn6m7GdLl0XR/XxsrAjbl3xY++ydC569ed5zu5lJ15EfV9whG1MMG9mcOJg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\John Reich\\Desktop\\wyterraform-src\\Wyterraform\\src\\CosmoLib\\CosmoLib.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\John Reich\\.nuget\\packages\\microsoft.netcore.app.ref\\5.0.0\\microsoft.netcore.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\John Reich\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\5.0.0\\microsoft.windowsdesktop.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\John Reich\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\5.0.0\\microsoft.aspnetcore.app.ref.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

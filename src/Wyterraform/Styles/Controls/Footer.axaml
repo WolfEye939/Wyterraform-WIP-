@@ -1,0 +1,74 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:st="using:LxmfPOC.Styles">
+    <Styles.Resources>
+        <LinearGradientBrush x:Key="FooterLightBackgroundBrush"
+                            StartPoint="0%,0%"
+                            EndPoint="0%,100%">
+            <GradientStop Offset="0.5" Color="#CCECECEC"/>
+            <GradientStop Offset="0.56" Color="#CCC0C0C0"/>
+        </LinearGradientBrush>
+        <LinearGradientBrush x:Key="FooterLightEdgeBackgroundBrush"
+                            StartPoint="0%,0%"
+                            EndPoint="0%,100%">
+            <GradientStop Offset="0" Color="#93000000"/>
+            <GradientStop Offset="0.5" Color="#CCAEAEAE"/>
+            <GradientStop Offset="0.75" Color="#CCFFFFFF"/>
+        </LinearGradientBrush>
+        <!--SolidColorBrush x:Key="FooterLightEdge2BackgroundBrush">#CCFFFFFF</SolidColorBrush-->
+        <!--SolidColorBrush x:Key="FooterLightBackgroundBrush1">#CCECECEC</SolidColorBrush>
+        <SolidColorBrush x:Key="FooterLightBackgroundBrush3">#CCC0C0C0</SolidColorBrush-->
+
+    </Styles.Resources>
+    <Style Selector="ContentControl.footer">
+        <Setter Property="IsTabStop" Value="False"/>
+        <Setter Property="Focusable" Value="False"/>
+        <Setter Property="Padding" Value="6"/>
+        <Setter Property="Height" Value="46"/>
+        <Setter Property="Template">
+            <ControlTemplate>
+                <Panel Margin="-1,0,-1,-1">
+                    <Border Margin="0,12,0,0"
+                        Background="#40000000"
+                        BoxShadow="0 -4 8 #40000000" />
+                    <st:AnglePoly Stroke="#80000000"
+                                StrokeThickness="2"
+                                HorizontalAlignment="Stretch"
+                                VerticalAlignment="Top"
+                                Height="36"
+                                TopLeftAngles="18/"
+                                TopRightAngles="18\"
+                                BottomRightAngles="18/"
+                                BottomLeftAngles="18\"
+                                Margin="100,0,164,0">
+                        <st:AnglePoly.Fill>
+                            <LinearGradientBrush StartPoint="0,0" EndPoint="0,20">
+                                <GradientStop Offset="0" Color="#C0606060" />
+                                <GradientStop Offset="1" Color="#C0404040" />
+                                <GradientStop Offset="1" Color="#A0202020" />
+                            </LinearGradientBrush>
+                        </st:AnglePoly.Fill>
+                    </st:AnglePoly>
+
+
+                    <st:AnglePoly Stroke="#80000000"
+                                StrokeThickness="2"
+                                HorizontalAlignment="Stretch"
+                                VerticalAlignment="Stretch"
+                                TopLeftAngles="96_24\"
+                                TopRightAngles="24/160_"
+                                Margin="0,12,0,0">
+                        <st:AnglePoly.Fill>
+                            <LinearGradientBrush StartPoint="0%,0%" EndPoint="0%,100%">
+                                <GradientStop Offset="0.875" Color="#C0FFFFFF" />
+                                <GradientStop Offset="0.875" Color="#80FFFFFF" />
+                            </LinearGradientBrush>
+                        </st:AnglePoly.Fill>
+                    </st:AnglePoly>
+                </Panel>
+            </ControlTemplate>
+        </Setter>
+    </Style>
+</Styles>

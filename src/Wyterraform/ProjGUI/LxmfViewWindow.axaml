@@ -1,0 +1,18 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:v="using:LxmfPOC.Views"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="LxmfPOC.Views.LxmfViewWindow"
+        Title="LxmfView"
+        RequestedThemeVariant="Dark">
+    <Window.Styles>
+        <StyleInclude Source="avares://Wyterraform/ProjGUI/Styles/AllStyles.axaml" />
+    </Window.Styles>
+
+    <DockPanel>
+        <ContentControl Classes="footer" DockPanel.Dock="Bottom" />
+        <v:LxmfView />
+    </DockPanel>
+</Window>

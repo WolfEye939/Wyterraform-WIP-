@@ -1,0 +1,11 @@
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\bin\Debug\net5.0\CosmoLib.deps.json
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\bin\Debug\net5.0\CosmoLib.dll
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\bin\Debug\net5.0\CosmoLib.pdb
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\CosmoLib\obj\Debug\net5.0\CosmoLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\CosmoLib\obj\Debug\net5.0\CosmoLib.AssemblyInfoInputs.cache
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\CosmoLib\obj\Debug\net5.0\CosmoLib.AssemblyInfo.cs
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\CosmoLib\obj\Debug\net5.0\CosmoLib.csproj.CoreCompileInputs.cache
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\CosmoLib\obj\Debug\net5.0\CosmoLib.dll
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\CosmoLib\obj\Debug\net5.0\refint\CosmoLib.dll
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\CosmoLib\obj\Debug\net5.0\CosmoLib.pdb
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\CosmoLib\obj\Debug\net5.0\ref\CosmoLib.dll

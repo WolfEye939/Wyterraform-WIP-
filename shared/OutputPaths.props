@@ -1,0 +1,20 @@
+<Project>
+	<PropertyGroup>
+		<OutputPathBase>$(MSBuildThisFileDirectory)../</OutputPathBase>
+		
+		<!--
+		<IntermediateOutputPath>$(OutputPathBase)obj/$(Configuration)</IntermediateOutputPath>
+		-->
+		<OutputPath>$(OutputPathBase)bin/$(Configuration)</OutputPath>
+	</PropertyGroup>
+    <!--
+	<PropertyGroup>
+		<OutputPathBase>$(MSBuildThisFileDirectory)output</OutputPathBase>
+		<OutputPathBase Condition="'$(Configuration)' == ''">$(OutputPathBase)/Debug</OutputPathBase>
+		<OutputPathBase Condition="'$(Configuration)' != ''">$(OutputPathBase)/$(Configuration)</OutputPathBase>
+		
+		<IntermediateOutputPath>$(OutputPathBase)/obj</IntermediateOutputPath>
+		<OutputPath>$(OutputPathBase)/bin</OutputPath>
+	</PropertyGroup>
+	-->
+</Project>

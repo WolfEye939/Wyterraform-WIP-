@@ -1,0 +1,13 @@
+c:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\bin\Debug\net5.0\Wyterraform.Scriptable.deps.json
+c:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\bin\Debug\net5.0\Wyterraform.Scriptable.dll
+c:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\bin\Debug\net5.0\Wyterraform.Scriptable.pdb
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\Wyterraform.Scriptable\obj\Debug\net5.0\Wyterraform.Scriptable.csproj.AssemblyReference.cache
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\Wyterraform.Scriptable\obj\Debug\net5.0\Wyterraform.Scriptable.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\Wyterraform.Scriptable\obj\Debug\net5.0\Wyterraform.Scriptable.AssemblyInfoInputs.cache
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\Wyterraform.Scriptable\obj\Debug\net5.0\Wyterraform.Scriptable.AssemblyInfo.cs
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\Wyterraform.Scriptable\obj\Debug\net5.0\Wyterraform.Scriptable.csproj.CoreCompileInputs.cache
+c:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\Wyterraform.Scriptable\obj\Debug\net5.0\Wyterraform.Scriptable.csproj.CopyComplete
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\Wyterraform.Scriptable\obj\Debug\net5.0\Wyterraform.Scriptable.dll
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\Wyterraform.Scriptable\obj\Debug\net5.0\refint\Wyterraform.Scriptable.dll
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\Wyterraform.Scriptable\obj\Debug\net5.0\Wyterraform.Scriptable.pdb
+c:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\Wyterraform.Scriptable\obj\Debug\net5.0\ref\Wyterraform.Scriptable.dll

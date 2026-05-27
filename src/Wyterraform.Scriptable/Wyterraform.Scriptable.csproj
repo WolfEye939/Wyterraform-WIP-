@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+    </PropertyGroup>
+    <Import Project="../../shared/OutputPaths.props" />
+    <ItemGroup>
+        <ProjectReference Include="../CosmoLib/CosmoLib.csproj" />
+    </ItemGroup>
+</Project>

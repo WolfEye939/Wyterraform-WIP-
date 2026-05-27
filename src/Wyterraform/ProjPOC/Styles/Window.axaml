@@ -1,0 +1,90 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="using:LxmfPOC">
+    <Styles.Resources>
+        <SolidColorBrush x:Key="ContentDialogBackgroundBrush">#FF252727</SolidColorBrush>
+        <SolidColorBrush x:Key="ContentDialogBorderBrush">#FF8A8B8B</SolidColorBrush>
+        <GradientStops x:Key="ContentDialogCornerShineStops">
+            <GradientStop Offset="0" Color="#FFFFFFFF"/>
+            <GradientStop Offset="0.5" Color="#60FFFFFF"/>
+            <GradientStop Offset="1" Color="#00FFFFFF"/>
+        </GradientStops>
+        <RadialGradientBrush x:Key="ContentDialogCornerShine_TopLeft"
+                            Center="0%,0%"
+                            GradientOrigin="0%,0%"
+                            Radius="1"
+                            GradientStops="{StaticResource ContentDialogCornerShineStops}"/>
+        <RadialGradientBrush x:Key="ContentDialogCornerShine_TopRight"
+                            Center="100%,0%"
+                            GradientOrigin="100%,0%"
+                            Radius="1"
+                            GradientStops="{StaticResource ContentDialogCornerShineStops}"/>
+        <RadialGradientBrush x:Key="ContentDialogCornerShine_BottomRight"
+                            Center="100%,100%"
+                            GradientOrigin="100%,100%"
+                            Radius="1"
+                            GradientStops="{StaticResource ContentDialogCornerShineStops}"/>
+        <RadialGradientBrush x:Key="ContentDialogCornerShine_BottomLeft"
+                            Center="0%,100%"
+                            GradientOrigin="0%,100%"
+                            Radius="1"
+                            GradientStops="{StaticResource ContentDialogCornerShineStops}"/>
+    </Styles.Resources>
+    <Style Selector=":is(Window).contentDialog">
+        <Setter Property="Padding" Value="32"/>
+        <Setter Property="Background" Value="{DynamicResource ContentDialogBackgroundBrush}"/>
+        <Setter Property="BorderBrush" Value="{DynamicResource ContentDialogBorderBrush}"/>
+        <Setter Property="BorderThickness" Value="2"/>
+        <Setter Property="Template">
+            <ControlTemplate>
+                <Panel Background="{TemplateBinding Background}">
+                    <Border Margin="2"
+                            BorderBrush="{TemplateBinding BorderBrush}"
+                            BorderThickness="{TemplateBinding BorderThickness}"
+                            CornerRadius="6">
+                        <Panel Classes="ShineCorners">
+                                    <!--BoxShadow="8 8 8 4 #FFFFFFFF"
+                                    Background="#FFFFFFFF"-->
+                            <Border CornerRadius="5,0,0,0"
+                                    HorizontalAlignment="Left"
+                                    VerticalAlignment="Top"
+                                    Background="{DynamicResource ContentDialogCornerShine_TopLeft}" />
+                            <Border CornerRadius="0,5,0,0"
+                                    HorizontalAlignment="Right"
+                                    VerticalAlignment="Top"
+                                    Background="{DynamicResource ContentDialogCornerShine_TopRight}" />
+                            <Border CornerRadius="0,0,5,0"
+                                    HorizontalAlignment="Right"
+                                    VerticalAlignment="Bottom"
+                                    Background="{DynamicResource ContentDialogCornerShine_BottomRight}" />
+                            <Border CornerRadius="0,0,0,5"
+                                    HorizontalAlignment="Left"
+                                    VerticalAlignment="Bottom"
+                                    Background="{DynamicResource ContentDialogCornerShine_BottomLeft}" />
+                        </Panel>
+                    </Border>
+                    <ContentPresenter x:Name="PART_ContentPresenter"
+                                    Content="{TemplateBinding Content}"
+                                    ContentTemplate="{TemplateBinding ContentTemplate}"
+                                    Margin="{TemplateBinding Padding}"
+                                    Background="Transparent"
+                                    BorderBrush="Transparent"
+                                    BorderThickness="0"/>
+                </Panel>
+            </ControlTemplate>
+        </Setter>
+    </Style>
+    <Style Selector=":is(Window).contentDialog /template/ :is(Panel).ShineCorners > Border">
+        <Setter Property="Width" Value="16"/>
+        <Setter Property="Height" Value="16"/>
+        <Setter Property="RenderTransform" Value="scale(0.75,1)"/>
+    </Style>
+    <Style Selector=":is(Window).contentDialog /template/ :is(Panel).ShineCorners > Border[HorizontalAlignment=Left]">
+        <Setter Property="RenderTransformOrigin" Value="0%,0%"/>
+    </Style>
+    <Style Selector=":is(Window).contentDialog /template/ :is(Panel).ShineCorners > Border[HorizontalAlignment=Right]">
+        <Setter Property="RenderTransformOrigin" Value="100%,0%"/>
+    </Style>
+</Styles>

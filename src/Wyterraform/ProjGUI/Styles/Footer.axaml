@@ -1,0 +1,67 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:st="using:LxmfPOC.Styles">
+    <Styles.Resources>
+        <LinearGradientBrush x:Key="FooterLightBackgroundBrush"
+                            StartPoint="0%,0%"
+                            EndPoint="0%,100%">
+            <GradientStop Offset="0.5" Color="#CCECECEC"/>
+            <GradientStop Offset="0.56" Color="#CCC0C0C0"/>
+        </LinearGradientBrush>
+        <LinearGradientBrush x:Key="FooterLightEdgeBackgroundBrush"
+                            StartPoint="0%,0%"
+                            EndPoint="0%,100%">
+            <GradientStop Offset="0" Color="#93000000"/>
+            <GradientStop Offset="0.5" Color="#CCAEAEAE"/>
+            <GradientStop Offset="0.75" Color="#CCFFFFFF"/>
+        </LinearGradientBrush>
+        <!--SolidColorBrush x:Key="FooterLightEdge2BackgroundBrush">#CCFFFFFF</SolidColorBrush-->
+        <!--SolidColorBrush x:Key="FooterLightBackgroundBrush1">#CCECECEC</SolidColorBrush>
+        <SolidColorBrush x:Key="FooterLightBackgroundBrush3">#CCC0C0C0</SolidColorBrush-->
+
+    </Styles.Resources>
+    <Style Selector="ContentControl.footer">
+        <Setter Property="IsTabStop" Value="False"/>
+        <Setter Property="Focusable" Value="False"/>
+        <Setter Property="Padding" Value="6"/>
+        <Setter Property="Margin" Value="0,-20,0,0"/>
+        <Setter Property="Template">
+            <ControlTemplate>
+                <!--Grid ColumnDefinitions="Auto,*,Auto" ColumnDefinitions="">
+                    <Panel Grid.Column="0">
+                        <Path Fill="{DynamicResource FooterLightBackgroundBrush1}"/-->
+                <Border 
+                        BorderThickness="0"
+                        Margin="0,20,0,0">
+                        <!--BoxShadow="0 8 16 8 #66000000"-->
+                    <Panel>
+                        <!--DockPanel>
+                            <Rectangle Grid.Row="0" DockPanel.Dock="Top"
+                                Height="8"
+                                Fill="{DynamicResource FooterLightEdgeBackgroundBrush}"
+                                />
+                                <Rectangle Grid.Column="1"
+                                    Fill="{DynamicResource FooterLightBackgroundBrush}" />
+                        </DockPanel-->
+                        <st:AnglePoly Fill="{DynamicResource FooterLightEdgeBackgroundBrush}"
+                                    Stroke="#FFFF00FF"
+                                    StrokeThickness="1"
+                                    TopLeftAngles="10,5,10,0"
+                                    TopRightAngles="0,5,5,15,5"
+                                    HorizontalAlignment="Stretch"
+                                    VerticalAlignment="Stretch"/>
+                        <ContentPresenter x:Name="PART_ContentPresenter"
+                                        Content="{TemplateBinding Content}"
+                                        ContentTemplate="{TemplateBinding ContentTemplate}"
+                                        Margin="{TemplateBinding Padding}"
+                                        Background="Transparent"
+                                        BorderBrush="Transparent"
+                                        BorderThickness="0" />
+                    </Panel>
+                </Border>
+            </ControlTemplate>
+        </Setter>
+    </Style>
+</Styles>

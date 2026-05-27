@@ -1,0 +1,123 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006">
+    <Styles.Resources>
+        <LinearGradientBrush x:Key="BodyBackgroundBrush"
+                            StartPoint="0%,0%"
+                            EndPoint="0%,50%"
+                            SpreadMethod="Reflect">
+            <GradientStop Offset="0" Color="#DB334455"/>
+            <GradientStop Offset="1" Color="#DB7799AA"/>
+        </LinearGradientBrush>
+        
+        <SolidColorBrush x:Key="BodyBorderBrush">#DB000000</SolidColorBrush>
+    </Styles.Resources>
+    <Style Selector="ContentControl.body">
+        <Setter Property="IsTabStop" Value="False"/>
+        <Setter Property="Focusable" Value="False"/>
+        <Setter Property="Padding" Value="18"/>
+        <Setter Property="Margin" Value="40,24"/>
+        <Setter Property="Background" Value="{DynamicResource BodyBackgroundBrush}"/>
+        <Setter Property="BorderBrush" Value="{DynamicResource BodyBorderBrush}"/>
+        <Setter Property="BorderThickness" Value="1"/>
+        <Setter Property="Template">
+            <ControlTemplate>
+                <Panel Margin="8">
+                    <Border BoxShadow="0 0 8 0 #FF000000"
+                            Background="#01000000"
+                            CornerRadius="5"/>
+                    <Border Background="{TemplateBinding Background}"
+                            BorderBrush="{TemplateBinding BorderBrush}"
+                            BorderThickness="{TemplateBinding BorderThickness}"
+                            CornerRadius="5"
+                            Padding="4,3">
+                        <Grid x:Name="DecorSurface"
+                            RowDefinitions="Auto,*,Auto"
+                            ColumnDefinitions="Auto,*,Auto">
+                            <Path x:Name="DecorLines"
+                                Data="
+                                M 1 0 L 128 0 L 138 10 L 160 10
+                                L 160 18 L 134 18 L 124 8 L 16 8 L 13 12 Z
+                                
+                                M 0 1 L 0 84 L 10 94 L 10 116
+                                L 18 116 L 18 90 L 8 80 L 8 16 L 12 13 Z"
+                                Grid.Column="0"
+                                Grid.Row="0"/>
+                            <Rectangle Classes="gap-fill"
+                                    VerticalAlignment="Top"
+                                    Margin="0,10,0,0"
+                                    Grid.Column="1"
+                                    Grid.Row="0"/>
+                            <Rectangle Grid.Column="3"
+                                    Grid.Row="0"
+                                    RenderTransform="scale(-1,1)">
+                                <Rectangle.Fill>
+                                    <VisualBrush Visual="{Binding #DecorLines}"/>
+                                </Rectangle.Fill>
+                            </Rectangle>
+
+
+                            <Rectangle Classes="gap-fill"
+                                    HorizontalAlignment="Left"
+                                    Margin="10,0,0,0"
+                                    Grid.Column="0"
+                                    Grid.Row="1"/>
+                            
+
+                            <Rectangle Grid.Column="0"
+                                    Grid.Row="2"
+                                    RenderTransform="scale(1,-1)">
+                                <Rectangle.Fill>
+                                    <VisualBrush Visual="{Binding #DecorLines}"/>
+                                </Rectangle.Fill>
+                            </Rectangle>
+                            <Rectangle Classes="gap-fill"
+                                    VerticalAlignment="Bottom"
+                                    Margin="0,0,0,10"
+                                    Grid.Column="1"
+                                    Grid.Row="2"/>
+                            <Rectangle Grid.Column="2"
+                                    Grid.Row="2"
+                                    RenderTransform="scale(-1,-1)">
+                                <Rectangle.Fill>
+                                    <VisualBrush Visual="{Binding #DecorLines}"/>
+                                </Rectangle.Fill>
+                            </Rectangle>
+
+
+                            <Rectangle Classes="gap-fill"
+                                    HorizontalAlignment="Right"
+                                    Margin="0,0,10,0"
+                                    Grid.Column="2"
+                                    Grid.Row="1"/>
+                        </Grid>
+                    </Border>
+                    <Border BoxShadow="inset 0 0 2 0 #C090AABB"
+                            Background="#01000000"
+                            CornerRadius="4"
+                            Margin="1"/>
+                    <ContentPresenter x:Name="PART_ContentPresenter"
+                                    Content="{TemplateBinding Content}"
+                                    ContentTemplate="{TemplateBinding ContentTemplate}"
+                                    Margin="{TemplateBinding Padding}"
+                                    Background="Transparent"
+                                    BorderBrush="Transparent"
+                                    BorderThickness="0" />
+                </Panel>
+            </ControlTemplate>
+        </Setter>
+    </Style>
+    <Style Selector="ContentControl.body /template/ :is(Panel)#DecorSurface > Path,
+                    ContentControl.body /template/ :is(Panel)#DecorSurface > Rectangle.gap-fill">
+        <Setter Property="Fill" Value="#40FFFFFF"/>
+    </Style>
+    <Style Selector="ContentControl.body /template/ :is(Panel)#DecorSurface > Rectangle.gap-fill">
+        <Setter Property="MinWidth" Value="8"/>
+        <Setter Property="MinHeight" Value="8"/>
+    </Style>
+    <Style Selector="ContentControl.body /template/ :is(Panel)#DecorSurface > Rectangle:not(.gap-fill)">
+        <Setter Property="Width" Value="160"/>
+        <Setter Property="Height" Value="116"/>
+    </Style>
+</Styles>

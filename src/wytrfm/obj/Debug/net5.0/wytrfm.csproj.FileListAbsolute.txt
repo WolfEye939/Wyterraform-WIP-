@@ -1,0 +1,17 @@
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\bin\Debug\net5.0\wytrfm.exe
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\bin\Debug\net5.0\wytrfm.deps.json
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\bin\Debug\net5.0\wytrfm.runtimeconfig.json
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\bin\Debug\net5.0\wytrfm.runtimeconfig.dev.json
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\bin\Debug\net5.0\wytrfm.dll
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\bin\Debug\net5.0\wytrfm.pdb
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\wytrfm\obj\Debug\net5.0\wytrfm.csproj.AssemblyReference.cache
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\wytrfm\obj\Debug\net5.0\wytrfm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\wytrfm\obj\Debug\net5.0\wytrfm.AssemblyInfoInputs.cache
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\wytrfm\obj\Debug\net5.0\wytrfm.AssemblyInfo.cs
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\wytrfm\obj\Debug\net5.0\wytrfm.csproj.CoreCompileInputs.cache
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\wytrfm\obj\Debug\net5.0\wytrfm.csproj.CopyComplete
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\wytrfm\obj\Debug\net5.0\wytrfm.dll
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\wytrfm\obj\Debug\net5.0\refint\wytrfm.dll
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\wytrfm\obj\Debug\net5.0\wytrfm.pdb
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\wytrfm\obj\Debug\net5.0\wytrfm.genruntimeconfig.cache
+C:\Users\John Reich\Desktop\wyterraform-src\Wyterraform\src\wytrfm\obj\Debug\net5.0\ref\wytrfm.dll

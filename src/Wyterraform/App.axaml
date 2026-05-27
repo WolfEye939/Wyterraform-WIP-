@@ -1,0 +1,21 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="using:Wyterraform"
+             x:Class="Wyterraform.App"
+             RequestedThemeVariant="Light">
+    <Application.Resources>
+        <!--
+        <StyleInclude x:Key="ProjPOC" Source="avares://Wyterraform/ProjPOC/Styles/AllStyles.axaml" />
+        <StyleInclude x:Key="ProjGUI" Source="avares://Wyterraform/ProjGUI/Styles/AllStyles.axaml" />
+        -->
+    </Application.Resources>
+    <Application.DataTemplates>
+        <local:ViewLocator/>
+    </Application.DataTemplates>
+
+    <Application.Styles>
+        <FluentTheme />
+        
+        <StyleInclude Source="avares://Wyterraform/Styles/Cosmo.axaml" />
+    </Application.Styles>
+</Application>

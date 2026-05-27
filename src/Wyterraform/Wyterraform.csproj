@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <Nullable>disable</Nullable>
+        <!--
+        <DefineConstants>$(DefineConstants);GUI_PROJ</DefineConstants>
+        <DefineConstants>$(DefineConstants);POC_PROJ</DefineConstants>
+        -->
+        <!--
+        <DefineConstants>$(DefineConstants);POC_PROJ;GUI_PROJ</DefineConstants>
+        -->
+    </PropertyGroup>
+    <Import Project="../../shared/OutputPaths.props" />
+    <Import Project="../../shared/Avalonia.props" />
+    <ItemGroup>
+        <ProjectReference Include="../CosmoLib/CosmoLib.csproj" />
+        <ProjectReference Include="../Wyterraform.Scriptable/Wyterraform.Scriptable.csproj" />
+        
+        <ProjectReference Include="../wytrfm/wytrfm.csproj" ReferenceOutputAssembly="False" />
+    </ItemGroup>
+    <ItemGroup>
+        <Folder Include="Models/" />
+        <AvaloniaResource Include="Assets/**" />
+    </ItemGroup>
+</Project>
